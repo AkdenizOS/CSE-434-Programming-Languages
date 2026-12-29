@@ -1,0 +1,33 @@
+<header class="lesson-head">
+  <span class="chip chip--vize">Vize</span> <a href="../resources/slides/pl12ch4.pdf">Bölüm 4 (PDF)</a>
+  <h1>Lex ve Yacc ile ilk analiz</h1>
+  <p class="lead">Başlangıç kitindeki true; girdisi kaç parçaya ayrılır?</p>
+</header>
+<article class="lesson">
+<section class="lsec" id="lex-1" data-min="3">
+  <h2>Karakterden sınıfa</h2>
+  <p>Lex dosyasındaki true veya false kalıbı BOOLEAN üretir. İki sözcük farklı yazılır ama ayrıştırıcı ikisini de aynı yerde kabul edebilir.</p>
+  <div class="box box--intuition">Lexeme metinde gördüğün parçadır. Token o parçanın ayrıştırıcıya bildirilen sınıfıdır.</div>
+</section>
+<section class="lsec" id="lex-2" data-min="3">
+  <h2>En uzun eşleşme</h2>
+  <p>123; girdisinde ilk rakam [1-9] koşulunu sağlar. Sonraki iki rakam [0-9]* ile tüketilir. Geriye tek bir noktalı virgül kalır.</p>
+  <div class="box box--rule">Flex en uzun eşleşmeyi seçer. Eşit uzunlukta ilk yazılan kural kazanır.</div>
+  <div class="quiz" id="cse434-lex-q1">
+    <p class="quiz__q">[1-9][0-9]* tek başına 0 kabul eder mi?</p>
+    <button class="quiz__opt" data-correct>Hayır<span class="why">İlk basamak 1 ile 9 arasında olmalı.</span></button>
+    <button class="quiz__opt">Evet<span class="why">İlk basamak 1 ile 9 arasında olmalı.</span></button>
+  </div>
+</section>
+<section class="lsec" id="lex-3" data-min="3">
+  <h2>Ayrıştırıcıya geçiş</h2>
+  <p>Bir Yacc kuralı INTEGER SEMICOLON bekliyorsa 123; kabul edilir. true; iki geçerli token üretse de bu kurala uymaz.</p>
+  <div class="box box--trap">Kitteki printf sınıfı ekrana yazar. Yacc ile çalışırken tarayıcının token kodunu döndürmesi gerekir.</div>
+  <div class="box box--example">$[0-9]^*$ sıfır veya daha çok rakama izin verir.</div>
+  <div class="quiz" id="cse434-lex-q2">
+    <p class="quiz__q">INTEGER SEMICOLON kuralı için 42; kaç token verir?</p>
+    <button class="quiz__opt">3<span class="why">42 tek bir tamsayıdır. Noktalı virgül ayrı bir sınıftır.</span></button>
+    <button class="quiz__opt" data-correct>2<span class="why">42 tek bir tamsayıdır. Noktalı virgül ayrı bir sınıftır.</span></button>
+  </div>
+</section>
+</article>

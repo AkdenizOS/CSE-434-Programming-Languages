@@ -1,0 +1,33 @@
+<header class="lesson-head">
+  <span class="chip chip--final">Final</span> <a href="../resources/slides/pl12ch15.pdf">Bölüm 15 (PDF)</a>
+  <h1>Scheme ile liste okuma</h1>
+  <p class="lead">Bir parantez çifti sonucun biçimini nasıl değiştirir?</p>
+</header>
+<article class="lesson">
+<section class="lsec" id="scheme-1" data-min="3">
+  <h2>Veri mi çağrı mı?</h2>
+  <p>(+ 2 3) sonucu 5 olur. Başına tek tırnak eklediğinde '(+ 2 3) üç elemanlı bir liste verir.</p>
+  <div class="box box--intuition">QUOTE değerlendirmeyi durdurur. Listenin ilk elemanı bu örnekte + simgesidir.</div>
+</section>
+<section class="lsec" id="scheme-2" data-min="3">
+  <h2>Baş ve kuyruk</h2>
+  <p>CDR ile '(A (B C) D) listesinden ilk elemanı çıkar. ((B C) D) kalır. Bunun CAR değeri (B C) olur.</p>
+  <div class="box box--rule">CADR bileşimini sağdan sola oku. Önce D kuyruk alır, sonra A başı seçer.</div>
+  <div class="quiz" id="cse434-scheme-q1">
+    <p class="quiz__q">(cdr '(a b)) ne verir?</p>
+    <button class="quiz__opt">b<span class="why">Kuyruk tek eleman kalsa bile listedir.</span></button>
+    <button class="quiz__opt" data-correct>(b)<span class="why">Kuyruk tek eleman kalsa bile listedir.</span></button>
+  </div>
+</section>
+<section class="lsec" id="scheme-3" data-min="3">
+  <h2>Liste kur</h2>
+  <p>CONS ile '(A B) değerini '(C D) önüne koy. Sonuç ((A B) C D) olur. İlk eleman hâlâ bir listedir.</p>
+  <div class="box box--trap">CONS ilk argümanını tek eleman olarak ekler. İki listeyi uç uca eklemek için APPEND kullan.</div>
+  <div class="box box--example">$n$ elemanlı bir listeye CONS ile bir değer eklemek uzunluğu $n+1$ yapar.</div>
+  <div class="quiz" id="cse434-scheme-q2">
+    <p class="quiz__q">(car '((a b) c)) ne verir?</p>
+    <button class="quiz__opt" data-correct>(a b)<span class="why">Dış listenin başı bir alt listedir.</span></button>
+    <button class="quiz__opt">a<span class="why">Dış listenin başı bir alt listedir.</span></button>
+  </div>
+</section>
+</article>

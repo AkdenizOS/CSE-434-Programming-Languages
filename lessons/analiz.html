@@ -1,0 +1,33 @@
+<header class="lesson-head">
+  <span class="chip chip--vize">Vize</span> <a href="../resources/slides/pl12ch3.pdf">Bölüm 3 (PDF)</a> · <a href="../resources/slides/pl12ch4.pdf">Bölüm 4 (PDF)</a>
+  <h1>LR ayrıştırma ve önkoşullar</h1>
+  <p class="lead">Bir ifadeyi tanımakla sonucunu garanti etmek için hangi adımlar gerekir?</p>
+</header>
+<article class="lesson">
+<section class="lsec" id="analiz-1" data-min="3">
+  <h2>Yığına bak</h2>
+  <p>E → E+T veya T, T → id olsun. id+id okunurken ilk id yığına kaydırılır (shift). Ardından T ve E olarak indirgenir (reduce).</p>
+  <div class="box box--intuition">Kaydırma girdiyi tüketir. İndirgeme üretimin sağ tarafını sol taraftaki simgeyle değiştirir.</div>
+</section>
+<section class="lsec" id="analiz-2" data-min="3">
+  <h2>Tabloyu izle</h2>
+  <p>2025 vize tablosunda durum 0 ile id kesişiminde S4 var. Durum 4 ve + için R4 uygula. T için GOTO(0,T) seni 2’ye götürür.</p>
+  <div class="box box--rule">İndirgemeden sonra açığa çıkan durumla GOTO sütununu oku. Sıradaki + hâlâ girdidedir.</div>
+  <div class="quiz" id="cse434-analiz-q1">
+    <p class="quiz__q">LR tablosunda R4 girdiden bir token tüketir mi?</p>
+    <button class="quiz__opt">Evet<span class="why">R4 yığındaki sağ tarafı indirger.</span></button>
+    <button class="quiz__opt" data-correct>Hayır<span class="why">R4 yığındaki sağ tarafı indirger.</span></button>
+  </div>
+</section>
+<section class="lsec" id="analiz-3" data-min="3">
+  <h2>Anlamı geriye doğru kur</h2>
+  <p>x = y + 3 ardından z = 2*x çalışsın. Sonuçta z değeri 10’u aşmalı. Önce z yerine 2*x, sonra x yerine y+3 yaz.</p>
+  <div class="box box--trap">En zayıf önkoşul (weakest precondition) için atamaları sondan başa işle. Tamsayı taşması olmadığını varsayıyoruz.</div>
+  <div class="box box--example">$2(y+3) &gt; 10$ eşitsizliği $y &gt; 2$ verir.</div>
+  <div class="quiz" id="cse434-analiz-q2">
+    <p class="quiz__q">x = y+1 sonrası x pozitif olmalı. En zayıf koşul hangisi?</p>
+    <button class="quiz__opt" data-correct>y &gt; -1<span class="why">y sıfırken de x pozitiftir.</span></button>
+    <button class="quiz__opt">y &gt; 0<span class="why">y sıfırken de x pozitiftir.</span></button>
+  </div>
+</section>
+</article>

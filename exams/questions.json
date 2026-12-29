@@ -1,0 +1,1563 @@
+{
+  "version": 2,
+  "sources": {
+    "2025-vize": "2025 Vize",
+    "2024-final": "2024 Final · P1",
+    "2024-final-sol": "2024 Final · P1–P5",
+    "2022-final": "2022 Final",
+    "2022-vize": "2022 Vize · Çözümlü",
+    "2019-final": "2019 Final",
+    "2019-final-sol": "2019 Final · Çözümlü",
+    "slayt": "CSE 434 slaytları"
+  },
+  "groups": [
+    {
+      "id": "2025-vize",
+      "title": "2025 Vize",
+      "exam": "vize"
+    },
+    {
+      "id": "2024-final",
+      "title": "2024 Final",
+      "exam": "final"
+    },
+    {
+      "id": "2022-final",
+      "title": "2022 Final",
+      "exam": "final"
+    },
+    {
+      "id": "2022-vize",
+      "title": "2022 Vize",
+      "exam": "vize"
+    },
+    {
+      "id": "2019-final",
+      "title": "2019 Final",
+      "exam": "final"
+    },
+    {
+      "id": "alistirma",
+      "title": "Alıştırmalar",
+      "exam": "practice"
+    }
+  ],
+  "topics": [
+    {
+      "id": "lex",
+      "lesson": "lex",
+      "title": "Lex ve Yacc ile ilk analiz"
+    },
+    {
+      "id": "tasarim",
+      "lesson": "tasarim",
+      "title": "Dil tasarımı ve okunabilirlik"
+    },
+    {
+      "id": "gramer",
+      "lesson": "gramer",
+      "title": "BNF ve belirsizlik"
+    },
+    {
+      "id": "analiz",
+      "lesson": "analiz",
+      "title": "LR ayrıştırma ve önkoşullar"
+    },
+    {
+      "id": "kapsam",
+      "lesson": "kapsam",
+      "title": "Bağlama ve kapsam"
+    },
+    {
+      "id": "turler",
+      "lesson": "turler",
+      "title": "Diziler ve bellek düzeni"
+    },
+    {
+      "id": "scheme",
+      "lesson": "scheme",
+      "title": "Scheme ile liste okuma"
+    },
+    {
+      "id": "lambda",
+      "lesson": "lambda",
+      "title": "Lambda, map ve özyineleme"
+    },
+    {
+      "id": "ifadeler",
+      "lesson": "ifadeler",
+      "title": "Kısa devre ve parametre aktarımı"
+    }
+  ],
+  "papers": [
+    {
+      "id": "2025-vize",
+      "title": "2025 Vize",
+      "term": "2025 Bahar",
+      "exam": "vize",
+      "file": "exams/archive/midterm_pl.pdf",
+      "note": "P4 belgede yer almıyor. Test yanıtları çalışma amaçlıdır."
+    },
+    {
+      "id": "2024-final",
+      "title": "2024 Final · P1",
+      "term": "2024 Bahar",
+      "exam": "final",
+      "file": "exams/archive/2024-final.pdf",
+      "note": "Yalnız P1. Diğer sorular iki sayfalık nüshada."
+    },
+    {
+      "id": "2024-final-sol",
+      "title": "2024 Final · P1–P5",
+      "term": "2024 Bahar",
+      "exam": "final",
+      "file": "exams/archive/pl-fin-24-fin-solutions.pdf"
+    },
+    {
+      "id": "2022-final",
+      "title": "2022 Final",
+      "term": "2022 Bahar",
+      "exam": "final",
+      "file": "exams/archive/22f.pdf"
+    },
+    {
+      "id": "2022-vize",
+      "title": "2022 Vize · Çözümlü",
+      "term": "2022 Bahar",
+      "exam": "vize",
+      "file": "exams/archive/2022-pl-mt-sol.pdf"
+    },
+    {
+      "id": "2019-final",
+      "title": "2019 Final",
+      "term": "2019 Bahar",
+      "exam": "final",
+      "file": "exams/archive/pl2019final.pdf",
+      "solutionFile": "exams/archive/PL2019S-final-sol.pdf"
+    },
+    {
+      "id": "2019-final-sol",
+      "title": "2019 Final · Çözümlü",
+      "term": "2019 Bahar",
+      "exam": "final",
+      "file": "exams/archive/PL2019S-final-sol.pdf"
+    }
+  ],
+  "questions": [
+    {
+      "id": "2025-vize-p1-1",
+      "type": "mcq",
+      "topics": [
+        "tasarim"
+      ],
+      "group": "2025-vize",
+      "exam": "vize",
+      "label": "2025 Vize · P1.1",
+      "number": "P1.1",
+      "ref": "2025 Vize · P1.1 · s. 1",
+      "paper": "exams/archive/midterm_pl.pdf#page=1",
+      "sources": [
+        "2025-vize"
+      ],
+      "stem": "Which of the following is a key criterion for language readability?",
+      "lang": "en",
+      "points": 2,
+      "options": [
+        "Dynamic typing",
+        "Syntax consistency",
+        "Compile time",
+        "Symbol overloading"
+      ],
+      "answer": 1,
+      "why": "Tutarlı sözdizimi aynı kalıbı farklı yerlerde tanımayı kolaylaştırır."
+    },
+    {
+      "id": "2025-vize-p1-2",
+      "type": "mcq",
+      "topics": [
+        "tasarim"
+      ],
+      "group": "2025-vize",
+      "exam": "vize",
+      "label": "2025 Vize · P1.2",
+      "number": "P1.2",
+      "ref": "2025 Vize · P1.2 · s. 1",
+      "paper": "exams/archive/midterm_pl.pdf#page=1",
+      "sources": [
+        "2025-vize"
+      ],
+      "stem": "What language was the first high-level programming language to be implemented?",
+      "lang": "en",
+      "points": 2,
+      "options": [
+        "ALGOL 60",
+        "Lisp",
+        "COBOL",
+        "Fortran I"
+      ],
+      "answer": 3,
+      "why": "Verilen seçenekler arasında ilk uygulanan Fortran I idi."
+    },
+    {
+      "id": "2025-vize-p1-3",
+      "type": "mcq",
+      "topics": [
+        "lambda"
+      ],
+      "group": "2025-vize",
+      "exam": "vize",
+      "label": "2025 Vize · P1.3",
+      "number": "P1.3",
+      "ref": "2025 Vize · P1.3 · s. 1",
+      "paper": "exams/archive/midterm_pl.pdf#page=1",
+      "sources": [
+        "2025-vize"
+      ],
+      "stem": "Which of the following describes a language with referential transparency?",
+      "lang": "en",
+      "points": 2,
+      "options": [
+        "Its variables can be reassigned freely",
+        "Functions yield the same output for the same input",
+        "It supports pointers",
+        "It allows side-effects in all expressions"
+      ],
+      "answer": 1,
+      "why": "Bir ifade yerine değeri yazıldığında gözlenen davranış korunur."
+    },
+    {
+      "id": "2025-vize-p1-4",
+      "type": "mcq",
+      "topics": [
+        "tasarim"
+      ],
+      "group": "2025-vize",
+      "exam": "vize",
+      "label": "2025 Vize · P1.4",
+      "number": "P1.4",
+      "ref": "2025 Vize · P1.4 · s. 1",
+      "paper": "exams/archive/midterm_pl.pdf#page=1",
+      "sources": [
+        "2025-vize"
+      ],
+      "stem": "What language was originally designed to support AI applications using symbolic computation?",
+      "lang": "en",
+      "points": 2,
+      "options": [
+        "Prolog",
+        "Scheme",
+        "Java",
+        "Lisp"
+      ],
+      "answer": 3,
+      "why": "Lisp sembolik hesaplama ve yapay zekâ araştırmaları için tasarlandı."
+    },
+    {
+      "id": "2025-vize-p1-5",
+      "type": "mcq",
+      "topics": [
+        "tasarim"
+      ],
+      "group": "2025-vize",
+      "exam": "vize",
+      "label": "2025 Vize · P1.5",
+      "number": "P1.5",
+      "ref": "2025 Vize · P1.5 · s. 1",
+      "paper": "exams/archive/midterm_pl.pdf#page=1",
+      "sources": [
+        "2025-vize"
+      ],
+      "stem": "Which of the following is a weakness of ALGOL 60?",
+      "lang": "en",
+      "points": 2,
+      "options": [
+        "Lack of recursion",
+        "Poor array support",
+        "No I/O capabilities",
+        "Lack of floating-point arithmetic"
+      ],
+      "answer": 2,
+      "why": "Dil tanımında standart giriş ve çıkış işlemleri yer almıyordu."
+    },
+    {
+      "id": "2025-vize-p1-6",
+      "type": "mcq",
+      "topics": [
+        "scheme"
+      ],
+      "group": "2025-vize",
+      "exam": "vize",
+      "label": "2025 Vize · P1.6",
+      "number": "P1.6",
+      "ref": "2025 Vize · P1.6 · s. 1",
+      "paper": "exams/archive/midterm_pl.pdf#page=1",
+      "sources": [
+        "2025-vize"
+      ],
+      "stem": "The evaluation of (CAR (CDR '(A B C))) in Scheme returns:",
+      "lang": "en",
+      "points": 2,
+      "options": [
+        "A",
+        "B",
+        "(B C)",
+        "C"
+      ],
+      "answer": 1,
+      "why": "CDR sonucu (B C), bunun ilk elemanı B olur."
+    },
+    {
+      "id": "2025-vize-p1-7",
+      "type": "mcq",
+      "topics": [
+        "gramer"
+      ],
+      "group": "2025-vize",
+      "exam": "vize",
+      "label": "2025 Vize · P1.7",
+      "number": "P1.7",
+      "ref": "2025 Vize · P1.7 · s. 1",
+      "paper": "exams/archive/midterm_pl.pdf#page=1",
+      "sources": [
+        "2025-vize"
+      ],
+      "stem": "The main advantage of using BNF to describe syntax is:",
+      "lang": "en",
+      "points": 2,
+      "options": [
+        "Faster execution",
+        "Easier I/O",
+        "Clear grammar definition",
+        "Object orientation"
+      ],
+      "answer": 2,
+      "why": "BNF üretim kurallarını açıkça gösterir."
+    },
+    {
+      "id": "2025-vize-p1-8",
+      "type": "mcq",
+      "topics": [
+        "gramer"
+      ],
+      "group": "2025-vize",
+      "exam": "vize",
+      "label": "2025 Vize · P1.8",
+      "number": "P1.8",
+      "ref": "2025 Vize · P1.8 · s. 1",
+      "paper": "exams/archive/midterm_pl.pdf#page=1",
+      "sources": [
+        "2025-vize"
+      ],
+      "stem": "A grammar that allows more than one parse tree for the same sentence is called:",
+      "lang": "en",
+      "points": 2,
+      "options": [
+        "Binary",
+        "Forked",
+        "Ambiguous",
+        "BNF"
+      ],
+      "answer": 2,
+      "why": "Bir cümleye birden çok ağaç düşmesi belirsizliktir."
+    },
+    {
+      "id": "2025-vize-p1-9",
+      "type": "mcq",
+      "topics": [
+        "lambda"
+      ],
+      "group": "2025-vize",
+      "exam": "vize",
+      "label": "2025 Vize · P1.9",
+      "number": "P1.9",
+      "ref": "2025 Vize · P1.9 · s. 1",
+      "paper": "exams/archive/midterm_pl.pdf#page=1",
+      "sources": [
+        "2025-vize"
+      ],
+      "stem": "Which of the following constructs is typical of functional programming languages?",
+      "lang": "en",
+      "points": 2,
+      "options": [
+        "Iterative loops",
+        "Assignment statements",
+        "Goto statements",
+        "First-class functions"
+      ],
+      "answer": 3,
+      "why": "Fonksiyonlar diğer değerler gibi argüman olarak geçirilebilir."
+    },
+    {
+      "id": "2025-vize-p1-10",
+      "type": "mcq",
+      "topics": [
+        "scheme"
+      ],
+      "group": "2025-vize",
+      "exam": "vize",
+      "label": "2025 Vize · P1.10",
+      "number": "P1.10",
+      "ref": "2025 Vize · P1.10 · s. 1",
+      "paper": "exams/archive/midterm_pl.pdf#page=1",
+      "sources": [
+        "2025-vize"
+      ],
+      "stem": "In Scheme, what does (DEFINE (square x) (* x x)) do?",
+      "lang": "en",
+      "points": 2,
+      "options": [
+        "Assigns a value to square",
+        "Binds a value to x",
+        "Defines a function",
+        "Creates a variable square"
+      ],
+      "answer": 2,
+      "why": "Başlıktaki square fonksiyonun adı, x parametresidir."
+    },
+    {
+      "id": "2025-vize-p1-11",
+      "type": "mcq",
+      "topics": [
+        "analiz"
+      ],
+      "group": "2025-vize",
+      "exam": "vize",
+      "label": "2025 Vize · P1.11",
+      "number": "P1.11",
+      "ref": "2025 Vize · P1.11 · s. 1",
+      "paper": "exams/archive/midterm_pl.pdf#page=1",
+      "sources": [
+        "2025-vize"
+      ],
+      "stem": "What does an operational semantics approach describe?",
+      "lang": "en",
+      "points": 2,
+      "options": [
+        "Program structure",
+        "Execution on a machine",
+        "Lexical rules",
+        "Type inference"
+      ],
+      "answer": 1,
+      "why": "İşlemsel anlam, yürütme sırasında makine durumunun değişimini açıklar."
+    },
+    {
+      "id": "2025-vize-p1-12",
+      "type": "mcq",
+      "topics": [
+        "tasarim"
+      ],
+      "group": "2025-vize",
+      "exam": "vize",
+      "label": "2025 Vize · P1.12",
+      "number": "P1.12",
+      "ref": "2025 Vize · P1.12 · s. 1",
+      "paper": "exams/archive/midterm_pl.pdf#page=1",
+      "sources": [
+        "2025-vize"
+      ],
+      "stem": "Which language was the first to support data abstraction through classes?",
+      "lang": "en",
+      "points": 2,
+      "options": [
+        "Java",
+        "C++",
+        "Smalltalk",
+        "SIMULA 67"
+      ],
+      "answer": 3,
+      "why": "SIMULA 67 sınıflar ile veri ve davranışı bir arada tanımladı."
+    },
+    {
+      "id": "2025-vize-p1-13",
+      "type": "mcq",
+      "topics": [
+        "lex"
+      ],
+      "group": "2025-vize",
+      "exam": "vize",
+      "label": "2025 Vize · P1.13",
+      "number": "P1.13",
+      "ref": "2025 Vize · P1.13 · s. 1",
+      "paper": "exams/archive/midterm_pl.pdf#page=1",
+      "sources": [
+        "2025-vize"
+      ],
+      "stem": "What is the main purpose of a lexical analyzer?",
+      "lang": "en",
+      "points": 2,
+      "options": [
+        "Build the parse tree",
+        "Tokenize source code",
+        "Detect type errors",
+        "Manage memory"
+      ],
+      "answer": 1,
+      "why": "Tarayıcı karakter dizisini token akışına çevirir."
+    },
+    {
+      "id": "2025-vize-p1-14",
+      "type": "mcq",
+      "topics": [
+        "scheme"
+      ],
+      "group": "2025-vize",
+      "exam": "vize",
+      "label": "2025 Vize · P1.14",
+      "number": "P1.14",
+      "ref": "2025 Vize · P1.14 · s. 1",
+      "paper": "exams/archive/midterm_pl.pdf#page=1",
+      "sources": [
+        "2025-vize"
+      ],
+      "stem": "What is the purpose of the QUOTE function in Scheme?",
+      "lang": "en",
+      "points": 2,
+      "options": [
+        "Converts atoms to strings",
+        "Prevents evaluation",
+        "Displays an expression",
+        "Compares two lists"
+      ],
+      "answer": 1,
+      "why": "QUOTE argümanını veri olarak döndürür."
+    },
+    {
+      "id": "2025-vize-p1-15",
+      "type": "mcq",
+      "topics": [
+        "tasarim"
+      ],
+      "group": "2025-vize",
+      "exam": "vize",
+      "label": "2025 Vize · P1.15",
+      "number": "P1.15",
+      "ref": "2025 Vize · P1.15 · s. 1",
+      "paper": "exams/archive/midterm_pl.pdf#page=1",
+      "sources": [
+        "2025-vize"
+      ],
+      "stem": "Which language contributed the first pointer data type and exception handling?",
+      "lang": "en",
+      "points": 2,
+      "options": [
+        "C",
+        "Java",
+        "PL/I",
+        "Ada"
+      ],
+      "answer": 2,
+      "why": "Bölüm 2 bu iki özelliği PL/I katkıları arasında sayar."
+    },
+    {
+      "id": "2025-vize-p2",
+      "type": "open",
+      "topics": [
+        "analiz"
+      ],
+      "group": "2025-vize",
+      "exam": "vize",
+      "label": "2025 Vize · P2",
+      "number": "P2",
+      "ref": "2025 Vize · P2 · s. 1",
+      "paper": "exams/archive/midterm_pl.pdf#page=1",
+      "sources": [
+        "2025-vize"
+      ],
+      "stem": "Compute the weakest preconditions. (a) x = y + 3; y = x / 2; {y > 5}. (b) a = b + 2 * a; b = 3 * a; {b < 30}.",
+      "lang": "en",
+      "points": 10
+    },
+    {
+      "id": "2025-vize-p3",
+      "type": "open",
+      "topics": [
+        "lambda"
+      ],
+      "group": "2025-vize",
+      "exam": "vize",
+      "label": "2025 Vize · P3",
+      "number": "P3",
+      "ref": "2025 Vize · P3 · s. 2",
+      "paper": "exams/archive/midterm_pl.pdf#page=2",
+      "sources": [
+        "2025-vize"
+      ],
+      "stem": "Given (define (fr n d) (/ (- n (modulo n d)) d)) and (define (td n) (modulo (fr n 10) 10)), evaluate (a) (td 348), (b) (map td '(5 23 161 98 1070)), (c) (filter (lambda (x) (= (td x) 10)) '(14 24 37 43 45 55 60)).",
+      "lang": "en",
+      "points": 15
+    },
+    {
+      "id": "2025-vize-p5",
+      "type": "open",
+      "topics": [
+        "gramer"
+      ],
+      "group": "2025-vize",
+      "exam": "vize",
+      "label": "2025 Vize · P5",
+      "number": "P5",
+      "ref": "2025 Vize · P5 · s. 2",
+      "paper": "exams/archive/midterm_pl.pdf#page=2",
+      "sources": [
+        "2025-vize"
+      ],
+      "stem": "Which strings belong to S → aSb | aSbb | SS | ε? Test abbb, ababab, abaabbb, aaabbbbbb.",
+      "lang": "en",
+      "points": 10
+    },
+    {
+      "id": "2025-vize-p6",
+      "type": "open",
+      "topics": [
+        "analiz"
+      ],
+      "group": "2025-vize",
+      "exam": "vize",
+      "label": "2025 Vize · P6",
+      "number": "P6",
+      "ref": "2025 Vize · P6 · s. 2",
+      "paper": "exams/archive/midterm_pl.pdf#page=2",
+      "sources": [
+        "2025-vize"
+      ],
+      "stem": "Trace the parse of id+(id+id). Use the LR table on page 2 for E → E + T, E → T, T → (E), T → id. Show stack, input and action.",
+      "lang": "en",
+      "points": 20
+    },
+    {
+      "id": "2022-vize-p1-1",
+      "type": "open",
+      "topics": [
+        "analiz"
+      ],
+      "group": "2022-vize",
+      "exam": "vize",
+      "label": "2022 Vize · Çözümlü · P1.1",
+      "number": "P1.1",
+      "ref": "2022 Vize · Çözümlü · P1.1 · s. 1",
+      "paper": "exams/archive/2022-pl-mt-sol.pdf#page=1",
+      "sources": [
+        "2022-vize"
+      ],
+      "stem": "Compute the weakest preconditions. (a) a = 2 * b + 1; b = a - 3; {b < 0}. (b) a = 3 * (2 * b + a); b = 2 * a - 1; {b > 5}.",
+      "lang": "en",
+      "points": 10
+    },
+    {
+      "id": "2022-vize-p1-2",
+      "type": "open",
+      "topics": [
+        "lex"
+      ],
+      "group": "2022-vize",
+      "exam": "vize",
+      "label": "2022 Vize · Çözümlü · P1.2",
+      "number": "P1.2",
+      "ref": "2022 Vize · Çözümlü · P1.2 · s. 1",
+      "paper": "exams/archive/2022-pl-mt-sol.pdf#page=1",
+      "sources": [
+        "2022-vize"
+      ],
+      "stem": "Write a single regular expression for numbers including integers (5, -3, etc.) and floating numbers (7.2, -0.3, etc.).",
+      "lang": "en",
+      "points": 5
+    },
+    {
+      "id": "2022-vize-p1-3",
+      "type": "open",
+      "topics": [
+        "lex"
+      ],
+      "group": "2022-vize",
+      "exam": "vize",
+      "label": "2022 Vize · Çözümlü · P1.3",
+      "number": "P1.3",
+      "ref": "2022 Vize · Çözümlü · P1.3 · s. 1",
+      "paper": "exams/archive/2022-pl-mt-sol.pdf#page=1",
+      "sources": [
+        "2022-vize"
+      ],
+      "stem": "Do regular expressions b+a*b* and b*a*b+ generate the same language? Justify your answer.",
+      "lang": "en",
+      "points": 5
+    },
+    {
+      "id": "2022-vize-p1-4",
+      "type": "open",
+      "topics": [
+        "lex"
+      ],
+      "group": "2022-vize",
+      "exam": "vize",
+      "label": "2022 Vize · Çözümlü · P1.4",
+      "number": "P1.4",
+      "ref": "2022 Vize · Çözümlü · P1.4 · s. 1",
+      "paper": "exams/archive/2022-pl-mt-sol.pdf#page=1",
+      "sources": [
+        "2022-vize"
+      ],
+      "stem": "Do regular expressions a*b+a*b*a* and a*b*a*b+a* generate the same language? Justify your answer.",
+      "lang": "en",
+      "points": 5
+    },
+    {
+      "id": "2022-vize-p2",
+      "type": "open",
+      "topics": [
+        "gramer"
+      ],
+      "group": "2022-vize",
+      "exam": "vize",
+      "label": "2022 Vize · Çözümlü · P2",
+      "number": "P2",
+      "ref": "2022 Vize · Çözümlü · P2 · s. 1",
+      "paper": "exams/archive/2022-pl-mt-sol.pdf#page=1",
+      "sources": [
+        "2022-vize"
+      ],
+      "stem": "S → AaBb, A → Aa | b, B → Bb | a. Which strings are generated? aababbab, abab, baba, baaaabb.",
+      "lang": "en",
+      "points": 20
+    },
+    {
+      "id": "2022-vize-p3",
+      "type": "open",
+      "topics": [
+        "gramer"
+      ],
+      "group": "2022-vize",
+      "exam": "vize",
+      "label": "2022 Vize · Çözümlü · P3",
+      "number": "P3",
+      "ref": "2022 Vize · Çözümlü · P3 · s. 2",
+      "paper": "exams/archive/2022-pl-mt-sol.pdf#page=2",
+      "sources": [
+        "2022-vize"
+      ],
+      "stem": "S → S + S | id, id → a | b | c. Give a leftmost derivation of c+b+a, prove ambiguity and modify the grammar to remove it.",
+      "lang": "en",
+      "points": 30
+    },
+    {
+      "id": "2022-vize-p4",
+      "type": "open",
+      "topics": [
+        "analiz"
+      ],
+      "group": "2022-vize",
+      "exam": "vize",
+      "label": "2022 Vize · Çözümlü · P4",
+      "number": "P4",
+      "ref": "2022 Vize · Çözümlü · P4 · s. 2",
+      "paper": "exams/archive/2022-pl-mt-sol.pdf#page=2",
+      "sources": [
+        "2022-vize"
+      ],
+      "stem": "Trace the parse of id+(id). Use the LR table on page 2 for E → E + T, E → T, T → (E), T → id. Show stack, input and action.",
+      "lang": "en",
+      "points": 25
+    },
+    {
+      "id": "2019-final-p1-1",
+      "type": "open",
+      "topics": [
+        "ifadeler"
+      ],
+      "group": "2019-final",
+      "exam": "final",
+      "label": "2019 Final · P1.1",
+      "number": "P1.1",
+      "ref": "2019 Final · P1.1 · s. 1",
+      "paper": "exams/archive/pl2019final.pdf#page=1",
+      "sources": [
+        "2019-final"
+      ],
+      "stem": "What is the use of a break statement in switch statements?",
+      "lang": "en"
+    },
+    {
+      "id": "2019-final-p1-2",
+      "type": "open",
+      "topics": [
+        "ifadeler"
+      ],
+      "group": "2019-final",
+      "exam": "final",
+      "label": "2019 Final · P1.2",
+      "number": "P1.2",
+      "ref": "2019 Final · P1.2 · s. 1",
+      "paper": "exams/archive/pl2019final.pdf#page=1",
+      "sources": [
+        "2019-final"
+      ],
+      "stem": "What is the role of the default segment in a switch statement?",
+      "lang": "en"
+    },
+    {
+      "id": "2019-final-p1-3",
+      "type": "open",
+      "topics": [
+        "turler"
+      ],
+      "group": "2019-final",
+      "exam": "final",
+      "label": "2019 Final · P1.3",
+      "number": "P1.3",
+      "ref": "2019 Final · P1.3 · s. 1",
+      "paper": "exams/archive/pl2019final.pdf#page=1",
+      "sources": [
+        "2019-final"
+      ],
+      "stem": "Without looking at compiler code, how would you test by running code whether an unfamiliar language stores multidimensional arrays in row major or column major order?",
+      "lang": "en"
+    },
+    {
+      "id": "2019-final-p1-4",
+      "type": "open",
+      "topics": [
+        "lambda"
+      ],
+      "group": "2019-final",
+      "exam": "final",
+      "label": "2019 Final · P1.4",
+      "number": "P1.4",
+      "ref": "2019 Final · P1.4 · s. 1",
+      "paper": "exams/archive/pl2019final.pdf#page=1",
+      "sources": [
+        "2019-final"
+      ],
+      "stem": "How does a functional language implement repetition?",
+      "lang": "en"
+    },
+    {
+      "id": "2019-final-p2",
+      "type": "open",
+      "topics": [
+        "ifadeler"
+      ],
+      "group": "2019-final",
+      "exam": "final",
+      "label": "2019 Final · P2",
+      "number": "P2",
+      "ref": "2019 Final · P2 · s. 1",
+      "paper": "exams/archive/pl2019final.pdf#page=1",
+      "sources": [
+        "2019-final"
+      ],
+      "stem": "int fun(int *i) { *i += 5; return 4; } In main: int x = 3; x = x + fun(&x); Find x assuming (a) left-to-right and (b) right-to-left operand evaluation.",
+      "lang": "en",
+      "points": 10
+    },
+    {
+      "id": "2019-final-p3",
+      "type": "open",
+      "topics": [
+        "kapsam"
+      ],
+      "group": "2019-final",
+      "exam": "final",
+      "label": "2019 Final · P3",
+      "number": "P3",
+      "ref": "2019 Final · P3 · s. 2",
+      "paper": "exams/archive/pl2019final.pdf#page=2",
+      "sources": [
+        "2019-final"
+      ],
+      "stem": "JavaScript: global x (A), local x in sub1 (B). sub2 is nested in sub1, sub3 is global. For main → sub1 → sub2 → sub3, which declaration of x does each subprogram reference under (a) static and (b) dynamic scoping?",
+      "lang": "en",
+      "points": 12
+    },
+    {
+      "id": "2019-final-p4",
+      "type": "open",
+      "topics": [
+        "kapsam"
+      ],
+      "group": "2019-final",
+      "exam": "final",
+      "label": "2019 Final · P4",
+      "number": "P4",
+      "ref": "2019 Final · P4 · s. 2",
+      "paper": "exams/archive/pl2019final.pdf#page=2",
+      "sources": [
+        "2019-final"
+      ],
+      "stem": "Declarations: main(x,y,z), sub1(a,y,z), sub2(a,b,z), sub3(a,x,w). Under dynamic scope list visible variables and declaring functions in the last call for each path from main: sub1 → sub2, sub1 → sub3, sub2 → sub3, sub3 → sub1.",
+      "lang": "en",
+      "points": 12
+    },
+    {
+      "id": "2019-final-p5",
+      "type": "open",
+      "topics": [
+        "scheme"
+      ],
+      "group": "2019-final",
+      "exam": "final",
+      "label": "2019 Final · P5",
+      "number": "P5",
+      "ref": "2019 Final · P5 · s. 2",
+      "paper": "exams/archive/pl2019final.pdf#page=2",
+      "sources": [
+        "2019-final"
+      ],
+      "stem": "Translate (COND ((> x 10) x) ((< x 5) (* 2 x)) ((= x 7) (+ x 10))) to C or Java and set the result to y.",
+      "lang": "en",
+      "points": 10
+    },
+    {
+      "id": "2019-final-p6",
+      "type": "open",
+      "topics": [
+        "ifadeler"
+      ],
+      "group": "2019-final",
+      "exam": "final",
+      "label": "2019 Final · P6",
+      "number": "P6",
+      "ref": "2019 Final · P6 · s. 3",
+      "paper": "exams/archive/pl2019final.pdf#page=3",
+      "sources": [
+        "2019-final"
+      ],
+      "stem": "swap(a,b) executes temp=a; a=b; b=temp; Initially value=2, list={1,3,5,7,9}. Show value and list after each successive call under pass-by-value and pass-by-reference: swap(value,list[0]); swap(list[0],list[1]); swap(value,list[value]);",
+      "lang": "en",
+      "points": 12
+    },
+    {
+      "id": "2019-final-p7a",
+      "type": "open",
+      "topics": [
+        "scheme"
+      ],
+      "group": "2019-final",
+      "exam": "final",
+      "label": "2019 Final · P7a",
+      "number": "P7a",
+      "ref": "2019 Final · P7a · s. 3",
+      "paper": "exams/archive/pl2019final.pdf#page=3",
+      "sources": [
+        "2019-final"
+      ],
+      "stem": "Show the steps in evaluating (CADDAR '((A N (T) L) Y)).",
+      "lang": "en"
+    },
+    {
+      "id": "2019-final-p7b",
+      "type": "open",
+      "topics": [
+        "scheme"
+      ],
+      "group": "2019-final",
+      "exam": "final",
+      "label": "2019 Final · P7b",
+      "number": "P7b",
+      "ref": "2019 Final · P7b · s. 3",
+      "paper": "exams/archive/pl2019final.pdf#page=3",
+      "sources": [
+        "2019-final"
+      ],
+      "stem": "What does (CONS '(A B) '(C D)) return?",
+      "lang": "en"
+    },
+    {
+      "id": "2019-final-p7c",
+      "type": "open",
+      "topics": [
+        "lambda"
+      ],
+      "group": "2019-final",
+      "exam": "final",
+      "label": "2019 Final · P7c",
+      "number": "P7c",
+      "ref": "2019 Final · P7c · s. 4",
+      "paper": "exams/archive/pl2019final.pdf#page=4",
+      "sources": [
+        "2019-final"
+      ],
+      "stem": "(define (x lis a b) (cond ((null? lis) 0) (else (cond ((eq? (car lis) a) (+ (x (cdr lis) a b) 1)) ((eq? (car lis) b) (- (x (cdr lis) a b) 1)) (else (x (cdr lis) a b)))))) Evaluate (x '(a t g g c g a a g t c) 'g 'c). What does x find?",
+      "lang": "en"
+    },
+    {
+      "id": "2019-final-pbonus",
+      "type": "open",
+      "topics": [
+        "lambda"
+      ],
+      "group": "2019-final",
+      "exam": "final",
+      "label": "2019 Final · PBonus",
+      "number": "PBonus",
+      "ref": "2019 Final · PBonus · s. 4",
+      "paper": "exams/archive/pl2019final.pdf#page=4",
+      "sources": [
+        "2019-final"
+      ],
+      "stem": "Write a Scheme function for F(0)=0, F(1)=1, F(n)=F(n−1)+F(n−2) for n ≥ 2. (fib 4) should return 3 and (fib 7) should return 13.",
+      "lang": "en",
+      "points": 15
+    },
+    {
+      "id": "2022-final-p1",
+      "type": "open",
+      "topics": [
+        "ifadeler"
+      ],
+      "group": "2022-final",
+      "exam": "final",
+      "label": "2022 Final · P1",
+      "number": "P1",
+      "ref": "2022 Final · P1 · s. 1",
+      "paper": "exams/archive/22f.pdf#page=1",
+      "sources": [
+        "2022-final"
+      ],
+      "stem": "V and W are the penultimate and last student ID digits. Find both C outputs. (a) int x=V; if (x || ++x) if (++x || x) printf(\"x=%d\\n\",x); (b) int i=W+10; while(i>V+1){ switch(i%2){ case 1: i=3*i+1; case 0: i=i/2; } printf(\"%d \",i); }",
+      "lang": "en",
+      "points": 10
+    },
+    {
+      "id": "2022-final-p2",
+      "type": "open",
+      "topics": [
+        "ifadeler"
+      ],
+      "group": "2022-final",
+      "exam": "final",
+      "label": "2022 Final · P2",
+      "number": "P2",
+      "ref": "2022 Final · P2 · s. 1",
+      "paper": "exams/archive/22f.pdf#page=1",
+      "sources": [
+        "2022-final"
+      ],
+      "stem": "V and W are the penultimate and last student ID digits. Find the C output: int j=W+2; goto labela; for(j=W;j<W+4;j++){ printf(\"Loop started\\n\"); goto labelb; labela: printf(\"label A %d\\n\",j); labelb: printf(\"label B %d\\n\",j); } Also give the Python output when f() executes yield \"A\"; yield \"B\"; return \"C\"; yield \"D\". Run obj=f(), print(type(obj)), then for x in obj: print(x).",
+      "lang": "en",
+      "points": 10
+    },
+    {
+      "id": "2022-final-p3",
+      "type": "open",
+      "topics": [
+        "ifadeler"
+      ],
+      "group": "2022-final",
+      "exam": "final",
+      "label": "2022 Final · P3",
+      "number": "P3",
+      "ref": "2022 Final · P3 · s. 1",
+      "paper": "exams/archive/22f.pdf#page=1",
+      "sources": [
+        "2022-final"
+      ],
+      "stem": "V and W are the penultimate and last student ID digits. int f(int *i){*i+=V; return 5;} int g(int *i){*i+=W; return 10;} int x=0,y=0; int z=f(&x)+x+g(&y)+y; Find z assuming left-to-right and right-to-left operand evaluation.",
+      "lang": "en",
+      "points": 10
+    },
+    {
+      "id": "2022-final-p4",
+      "type": "open",
+      "topics": [
+        "kapsam"
+      ],
+      "group": "2022-final",
+      "exam": "final",
+      "label": "2022 Final · P4",
+      "number": "P4",
+      "ref": "2022 Final · P4 · s. 2",
+      "paper": "exams/archive/22f.pdf#page=2",
+      "sources": [
+        "2022-final"
+      ],
+      "stem": "V and W are the penultimate and last student ID digits. Global x=W. Global sub1 prints x. Global sub2 declares local x=V+10 and calls sub1. What does sub2() output under static and dynamic scoping?",
+      "lang": "en",
+      "points": 10
+    },
+    {
+      "id": "2022-final-p5",
+      "type": "open",
+      "topics": [
+        "kapsam"
+      ],
+      "group": "2022-final",
+      "exam": "final",
+      "label": "2022 Final · P5",
+      "number": "P5",
+      "ref": "2022 Final · P5 · s. 2",
+      "paper": "exams/archive/22f.pdf#page=2",
+      "sources": [
+        "2022-final"
+      ],
+      "stem": "Under dynamic scope, list visible variables and their declaring functions in the last call. Declarations: main(a,b,c), fun1(b,c,d), fun2(c,d,e), fun3(d,e,f). Start in main and follow each sequence of function numbers: 1→2→3, 1→3, 2→3→1, 3→1, 1→3→2, 3→2→1.",
+      "lang": "en",
+      "points": 30
+    },
+    {
+      "id": "2022-final-p6",
+      "type": "open",
+      "topics": [
+        "ifadeler"
+      ],
+      "group": "2022-final",
+      "exam": "final",
+      "label": "2022 Final · P6",
+      "number": "P6",
+      "ref": "2022 Final · P6 · s. 2",
+      "paper": "exams/archive/22f.pdf#page=2",
+      "sources": [
+        "2022-final"
+      ],
+      "stem": "V and W are the penultimate and last student ID digits. void fun(int first,int second){first+=first; second+=second;} int list[2]={V,W+10}; fun(list[0],list[1]); Give list under pass-by-value and pass-by-reference.",
+      "lang": "en",
+      "points": 10
+    },
+    {
+      "id": "2022-final-p7",
+      "type": "open",
+      "topics": [
+        "scheme",
+        "lambda"
+      ],
+      "group": "2022-final",
+      "exam": "final",
+      "label": "2022 Final · P7",
+      "number": "P7",
+      "ref": "2022 Final · P7 · s. 2",
+      "paper": "exams/archive/22f.pdf#page=2",
+      "sources": [
+        "2022-final"
+      ],
+      "stem": "Evaluate (a) (CADDR '(((A K) (D E) N) (I Z) (C S) E)) and (b) (CONS '(A K) (CONS '(D E) (CONS '(N I Z) '(C S E)))). (c) Given (define (f s lis) (cond ((null? lis) '()) ((equal? s (car lis)) (cdr lis)) (else (f s (cdr lis))))), evaluate (f 't '(a g c t a t g c)), (f 't '(a g c (t a) t g c)), (f 't '(a g c t (a t g) c)).",
+      "lang": "en",
+      "points": 35
+    },
+    {
+      "id": "2024-final-p1",
+      "type": "open",
+      "topics": [
+        "ifadeler",
+        "lambda"
+      ],
+      "group": "2024-final",
+      "exam": "final",
+      "label": "2024 Final · P1 · P1",
+      "number": "P1",
+      "ref": "2024 Final · P1 · P1 · s. 1",
+      "paper": "exams/archive/2024-final.pdf#page=1",
+      "sources": [
+        "2024-final"
+      ],
+      "stem": "V and W are the penultimate and last student ID digits. Find both outputs. C: int x=V; if (++x/6 || --x/3) printf(\"x=%d\\n\",x); else printf(\"None\\n\"); Scheme: (define (f n) (display n) (display \" \") (cond ((= n 1) '()) ((even? n) (f (/ n 2))) (else (f (+ (* n 3) 1))))) Call f with W+3.",
+      "lang": "en",
+      "points": 10
+    },
+    {
+      "id": "2024-final-sol-p2",
+      "type": "open",
+      "topics": [
+        "ifadeler"
+      ],
+      "group": "2024-final",
+      "exam": "final",
+      "label": "2024 Final · P1–P5 · P2",
+      "number": "P2",
+      "ref": "2024 Final · P1–P5 · P2 · s. 1",
+      "paper": "exams/archive/pl-fin-24-fin-solutions.pdf#page=1",
+      "sources": [
+        "2024-final-sol"
+      ],
+      "stem": "V and W are the penultimate and last student ID digits. int f(int *i){*i+=V; return 5;} int g(int *i){*i+=W; f(i); return 10;} int x=0,y=0; int z=f(&x)+g(&y)+y+x; Find z assuming left-to-right and right-to-left operand evaluation.",
+      "lang": "en",
+      "points": 10
+    },
+    {
+      "id": "2024-final-sol-p3",
+      "type": "open",
+      "topics": [
+        "kapsam"
+      ],
+      "group": "2024-final",
+      "exam": "final",
+      "label": "2024 Final · P1–P5 · P3",
+      "number": "P3",
+      "ref": "2024 Final · P1–P5 · P3 · s. 1",
+      "paper": "exams/archive/pl-fin-24-fin-solutions.pdf#page=1",
+      "sources": [
+        "2024-final-sol"
+      ],
+      "stem": "Under dynamic scope, list visible variables and their declaring functions in the last call. Declarations: main(a,b,c), fun1(b,c,d), fun2(c,d,e), fun3(d,e,f). Start in main and follow each sequence of function numbers: 2→1→3, 3→2, 3→1→2, 1→2, 2→1, 2→3.",
+      "lang": "en",
+      "points": 30
+    },
+    {
+      "id": "2024-final-sol-p4",
+      "type": "open",
+      "topics": [
+        "scheme",
+        "lambda"
+      ],
+      "group": "2024-final",
+      "exam": "final",
+      "label": "2024 Final · P1–P5 · P4",
+      "number": "P4",
+      "ref": "2024 Final · P1–P5 · P4 · s. 2",
+      "paper": "exams/archive/pl-fin-24-fin-solutions.pdf#page=2",
+      "sources": [
+        "2024-final-sol"
+      ],
+      "stem": "Fill in (C________R '(((A K) (D E) N) (I Z) (C S) E)) separately to obtain K, D and Z. Complete (map (____________ (list) (________ ________)) '((A K) (D E) (N I) (Z C) (S E))) to obtain (K E I C E).",
+      "lang": "en",
+      "points": 30
+    },
+    {
+      "id": "2024-final-sol-p5",
+      "type": "open",
+      "topics": [
+        "lambda"
+      ],
+      "group": "2024-final",
+      "exam": "final",
+      "label": "2024 Final · P1–P5 · P5",
+      "number": "P5",
+      "ref": "2024 Final · P1–P5 · P5 · s. 2",
+      "paper": "exams/archive/pl-fin-24-fin-solutions.pdf#page=2",
+      "sources": [
+        "2024-final-sol"
+      ],
+      "stem": "(define (f lst) (cond ((null? lst) 0) ((list? (car lst)) (+ (g (car lst)) (f (cdr lst)))) (else (+ (car lst) (f (cdr lst)))))) (define (g lst) (cond ((null? lst) 1) ((list? (car lst)) (* (f (car lst)) (g (cdr lst)))) (else (* (car lst) (g (cdr lst)))))) Evaluate both f and g on each list: '(2 2 (2 2) (2 (2 2))) and '(1 2 (3 4) (5 4 (3 2) 1)). Show calculations. A correct answer without correct calculation earns only 1 point.",
+      "lang": "en",
+      "points": 20
+    },
+    {
+      "id": "alistirma-1",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "lex"
+      ],
+      "lang": "tr",
+      "ref": "Alıştırma · CSE 434 slaytları",
+      "stem": "Flex kuralları sırasıyla if ve [a-z]+ ise ifx nasıl okunur?",
+      "options": [
+        "if ve x",
+        "Tek bir ad",
+        "Üç ayrı harf"
+      ],
+      "answer": 1,
+      "why": "Üç karakterlik eşleşme iki karakterlik anahtar sözcükten uzundur.",
+      "sources": [
+        "slayt"
+      ]
+    },
+    {
+      "id": "alistirma-2",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "lex"
+      ],
+      "lang": "tr",
+      "ref": "Alıştırma · CSE 434 slaytları",
+      "stem": "Flex kuralları sırasıyla if ve [a-z]+ ise if girdisinde hangisi kazanır?",
+      "options": [
+        "if",
+        "[a-z]+",
+        "İkisi de"
+      ],
+      "answer": 0,
+      "why": "Uzunluklar eşitse dosyadaki ilk kural seçilir.",
+      "sources": [
+        "slayt"
+      ]
+    },
+    {
+      "id": "alistirma-3",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "tasarim"
+      ],
+      "lang": "tr",
+      "ref": "Alıştırma · CSE 434 slaytları",
+      "stem": "Aynı görev için çok sayıda eşdeğer gösterim hangi ölçütü doğrudan zorlar?",
+      "options": [
+        "Çalışma hızı",
+        "Bellek kapasitesi",
+        "Sadelik"
+      ],
+      "answer": 2,
+      "why": "Okuyucu tek bir kavram için birden çok yazım öğrenir.",
+      "sources": [
+        "slayt"
+      ]
+    },
+    {
+      "id": "alistirma-4",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "gramer"
+      ],
+      "lang": "tr",
+      "ref": "Alıştırma · CSE 434 slaytları",
+      "stem": "S → aSb veya ε ile aabb üretirken kaç kez aSb seçilir?",
+      "options": [
+        "1",
+        "2",
+        "4"
+      ],
+      "answer": 1,
+      "why": "Her seçim bir a ve bir b ekler.",
+      "sources": [
+        "slayt"
+      ]
+    },
+    {
+      "id": "alistirma-5",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "gramer"
+      ],
+      "lang": "tr",
+      "ref": "Alıştırma · CSE 434 slaytları",
+      "stem": "E → E+E veya id için id+id+id kaç farklı ayrıştırma ağacına sahiptir?",
+      "options": [
+        "2",
+        "3",
+        "1"
+      ],
+      "answer": 0,
+      "why": "Kökteki artı iki farklı yerde olabilir.",
+      "sources": [
+        "slayt"
+      ]
+    },
+    {
+      "id": "alistirma-6",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "analiz"
+      ],
+      "lang": "tr",
+      "ref": "Alıştırma · CSE 434 slaytları",
+      "stem": "x = 2*y ardından z = x+4 için z > 12 hangi koşula denktir?",
+      "options": [
+        "y > 8",
+        "y > 6",
+        "y > 4"
+      ],
+      "answer": 2,
+      "why": "2y+4 > 12 eşitsizliğinden 2y > 8 çıkar.",
+      "sources": [
+        "slayt"
+      ]
+    },
+    {
+      "id": "alistirma-7",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "analiz"
+      ],
+      "lang": "tr",
+      "ref": "Alıştırma · CSE 434 slaytları",
+      "stem": "LR tablosunda S3 hangi işlemi belirtir?",
+      "options": [
+        "Üç üretim uygula",
+        "Kaydır ve durum 3’e geç",
+        "Üç simge sil"
+      ],
+      "answer": 1,
+      "why": "S kaydırmadır. Sayı hedef durumdur.",
+      "sources": [
+        "slayt"
+      ]
+    },
+    {
+      "id": "alistirma-8",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "kapsam"
+      ],
+      "lang": "tr",
+      "ref": "Alıştırma · CSE 434 slaytları",
+      "stem": "main, yerel x tanımlayan f’yi çağırıyor. f içindeki g de yerel x tanımlıyor. g kendi x değerini okurken hangi bağ seçilir?",
+      "options": [
+        "g",
+        "f",
+        "main"
+      ],
+      "answer": 0,
+      "why": "Her iki kapsam kuralı da önce yerel bağa bakar.",
+      "sources": [
+        "slayt"
+      ]
+    },
+    {
+      "id": "alistirma-9",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "turler"
+      ],
+      "lang": "tr",
+      "ref": "Alıştırma · CSE 434 slaytları",
+      "stem": "3 satır, 4 sütun ve 8 baytlık öğelerle sütun düzeninde [0,1] başlangıçtan kaç bayt uzaktır? İndisler sıfırdan başlar.",
+      "options": [
+        "8",
+        "32",
+        "24"
+      ],
+      "answer": 2,
+      "why": "Bir sütun üç öğe içerir. 3 × 8 = 24.",
+      "sources": [
+        "slayt"
+      ]
+    },
+    {
+      "id": "alistirma-10",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "scheme"
+      ],
+      "lang": "tr",
+      "ref": "Alıştırma · CSE 434 slaytları",
+      "stem": "(car (cdr '((a) (b c) d))) ne verir?",
+      "options": [
+        "b",
+        "(b c)",
+        "((b c) d)"
+      ],
+      "answer": 1,
+      "why": "CDR ilk alt listeyi atar. CAR sıradaki alt listeyi bütün olarak alır.",
+      "sources": [
+        "slayt"
+      ]
+    },
+    {
+      "id": "alistirma-11",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "scheme"
+      ],
+      "lang": "tr",
+      "ref": "Alıştırma · CSE 434 slaytları",
+      "stem": "(cons 'a '()) hangi değeri üretir?",
+      "options": [
+        "(a)",
+        "a",
+        "()"
+      ],
+      "answer": 0,
+      "why": "Boş listenin önüne bir simge eklenir.",
+      "sources": [
+        "slayt"
+      ]
+    },
+    {
+      "id": "alistirma-12",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "lambda"
+      ],
+      "lang": "tr",
+      "ref": "Alıştırma · CSE 434 slaytları",
+      "stem": "(filter odd? '(2 3 4 5)) sonucu nedir?",
+      "options": [
+        "(2 4)",
+        "(#f #t #f #t)",
+        "(3 5)"
+      ],
+      "answer": 2,
+      "why": "Yalnız tek sayılar sırayla kalır.",
+      "sources": [
+        "slayt"
+      ]
+    },
+    {
+      "id": "alistirma-13",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "lambda"
+      ],
+      "lang": "tr",
+      "ref": "Alıştırma · CSE 434 slaytları",
+      "stem": "((lambda (x) (+ x x)) 4) kaçtır?",
+      "options": [
+        "4",
+        "8",
+        "16"
+      ],
+      "answer": 1,
+      "why": "İki x yerine de 4 yazılır.",
+      "sources": [
+        "slayt"
+      ]
+    },
+    {
+      "id": "alistirma-14",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "ifadeler"
+      ],
+      "lang": "tr",
+      "ref": "Alıştırma · CSE 434 slaytları",
+      "stem": "C dilinde x=1 iken x && ++x ifadesinden sonra x kaçtır?",
+      "options": [
+        "2",
+        "1",
+        "0"
+      ],
+      "answer": 0,
+      "why": "Sol taraf doğru olduğundan sağ taraf da çalışır.",
+      "sources": [
+        "slayt"
+      ]
+    },
+    {
+      "id": "alistirma-15",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "ifadeler"
+      ],
+      "lang": "tr",
+      "ref": "Alıştırma · CSE 434 slaytları",
+      "stem": "p ve q aynı hücreye referansla bağlı. Başlangıç 2 ise p=p+1 ardından q=q*2 sonucu nedir?",
+      "options": [
+        "4",
+        "5",
+        "6"
+      ],
+      "answer": 2,
+      "why": "İlk yazma hücreyi 3 yapar. İkinci işlem aynı hücreyi ikiyle çarpar.",
+      "sources": [
+        "slayt"
+      ]
+    }
+  ]
+}

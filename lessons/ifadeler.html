@@ -1,0 +1,33 @@
+<header class="lesson-head">
+  <span class="chip chip--final">Final</span> <a href="../resources/slides/pl12ch7.pdf">Bölüm 7 (PDF)</a> · <a href="../resources/slides/pl12ch8.pdf">Bölüm 8 (PDF)</a> · <a href="../resources/slides/pl12ch9.pdf">Bölüm 9 (PDF)</a>
+  <h1>Kısa devre ve parametre aktarımı</h1>
+  <p class="lead">Bir satırda iki artırım varsa ikisi de çalışır mı?</p>
+</header>
+<article class="lesson">
+<section class="lsec" id="ifadeler-1" data-min="3">
+  <h2>Sol tarafı hesapla</h2>
+  <p>C dilinde x başlangıçta 2 olsun. x &#124;&#124; ++x ifadesinde sol taraf doğru olduğundan sağ taraf atlanır. x değeri 2 kalır.</p>
+  <div class="box box--intuition">Kısa devre (short-circuit evaluation) sonucuna karar verilen mantıksal işlemin kalanını atlar.</div>
+</section>
+<section class="lsec" id="ifadeler-2" data-min="3">
+  <h2>Sıfırla karşılaştır</h2>
+  <p>x sıfırsa aynı ifadede sol taraf yanlış çıkar. ++x çalışır, x bir olur ve ifade doğru döner.</p>
+  <div class="box box--rule">Mantıksal VE işleminde durma koşulu tersine döner. Sol taraf yanlışsa sağ taraf atlanır.</div>
+  <div class="quiz" id="cse434-ifadeler-q1">
+    <p class="quiz__q">C dilinde x=0 iken x &amp;&amp; ++x sonrası x kaçtır?</p>
+    <button class="quiz__opt" data-correct>0<span class="why">Sol taraf yanlış olduğu için artırım atlanır.</span></button>
+    <button class="quiz__opt">1<span class="why">Sol taraf yanlış olduğu için artırım atlanır.</span></button>
+  </div>
+</section>
+<section class="lsec" id="ifadeler-3" data-min="3">
+  <h2>Kopya mı ortak hücre mi?</h2>
+  <p>Bir yordam p değerini iki katına çıkarıyor. x değeri 3 iken p kopyaysa yalnız yerel değer 6 olur. p doğrudan x hücresine bağlıysa çağıran da 6 görür.</p>
+  <div class="box box--trap">C parametreleri değerle aktarır (pass-by-value). Adres kopyalanırsa işaretçi üzerinden hedef hücre değiştirilebilir. Sınavdaki referansla aktarım ayrı bir varsayımdır.</div>
+  <div class="box box--example">Referansla aktarımda (pass-by-reference) bu örnek $x ← 2x$ etkisi yapar.</div>
+  <div class="quiz" id="cse434-ifadeler-q2">
+    <p class="quiz__q">Değerle aktarılan int p için p=7 ataması çağıranın int değişkenini değiştirir mi?</p>
+    <button class="quiz__opt">Evet<span class="why">Atama yerel kopyaya yapılır.</span></button>
+    <button class="quiz__opt" data-correct>Hayır<span class="why">Atama yerel kopyaya yapılır.</span></button>
+  </div>
+</section>
+</article>

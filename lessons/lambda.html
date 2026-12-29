@@ -1,0 +1,52 @@
+<header class="lesson-head">
+  <span class="chip chip--final">Final</span> <a href="../resources/slides/pl12ch15.pdf">Bölüm 15 (PDF)</a>
+  <h1>Lambda, map ve özyineleme</h1>
+  <p class="lead">Bir listedeki sayıların karelerini alırken hangi adımı tekrar edersin?</p>
+</header>
+<article class="lesson">
+<section class="lsec" id="lambda-1" data-min="3">
+  <h2>İşlemi değer olarak ver</h2>
+  <p>(lambda (x) (* x x)) adsız bir fonksiyondur. Bunu 3 ile çağırdığında gövdedeki iki x de 3 olur ve sonuç 9 çıkar.</p>
+  <div class="box box--intuition">Yüksek dereceli fonksiyon (higher-order function) başka bir fonksiyonu argüman olarak alabilir.</div>
+</section>
+<section class="lsec" id="lambda-2" data-min="3">
+  <h2>Dönüştür veya seç</h2>
+  <p>(map (lambda (x) (* x x)) '(2 3 4)) sonucu (4 9 16). Aynı girdide (filter even? '(2 3 4)) sonucu (2 4).</p>
+  <div class="box box--rule">map her öğe için sonuç üretir. filter koşulu sağlayan özgün öğeleri sırasıyla tutar.</div>
+  <div id="lambda-iz"></div>
+  <div class="quiz" id="cse434-lambda-q1">
+    <p class="quiz__q">(map even? '(2 3)) kaç sonuç verir?</p>
+    <button class="quiz__opt" data-correct>2<span class="why">Her öğe için bir doğruluk değeri üretilir.</span></button>
+    <button class="quiz__opt">1<span class="why">Her öğe için bir doğruluk değeri üretilir.</span></button>
+  </div>
+</section>
+<section class="lsec" id="lambda-3" data-min="3">
+  <h2>Kuyruğa in</h2>
+  <p>Bir listeyi toplamak için boş listede 0 döndür. Diğer durumda başı kuyruğun toplamına ekle. (2 3) için en derindeki çağrı boş listeyi görür.</p>
+  <div class="box box--trap">Özyineleme (recursion) her adımda taban durumuna yaklaşmalı. Aynı listeyi tekrar vermek ilerleme sağlamaz.</div>
+  <div class="box box--example">Çağrılar geri dönerken $2+(3+0)=5$ elde edilir.</div>
+  <div class="quiz" id="cse434-lambda-q2">
+    <p class="quiz__q">Bir sayı listesinin çarpımında boş liste için hangi değer sonucu korur?</p>
+    <button class="quiz__opt">0<span class="why">Bir çarpmanın etkisiz elemanıdır.</span></button>
+    <button class="quiz__opt" data-correct>1<span class="why">Bir çarpmanın etkisiz elemanıdır.</span></button>
+  </div>
+</section>
+</article>
+<script>
+(() => {
+  const frames = [];
+  const result = [];
+  for (const x of [2, 3, 4]) {
+    result.push(x * x);
+    frames.push({ text: '(' + result.join(' ') + ')', caption: x + ' × ' + x + ' = ' + x * x });
+  }
+  Lab.stepper(document.getElementById("lambda-iz"), {
+    title: "Kareleri sırayla ekle",
+    frames,
+    render(frame, index, stage) {
+      stage.style.color = "var(--accent)";
+      stage.textContent = frame.text;
+    }
+  });
+})();
+</script>

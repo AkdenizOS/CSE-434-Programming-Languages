@@ -1,0 +1,33 @@
+<header class="lesson-head">
+  <span class="chip chip--vize">Vize</span> <a href="../resources/slides/pl12ch3.pdf">Bölüm 3 (PDF)</a>
+  <h1>BNF ve belirsizlik</h1>
+  <p class="lead">a+a+a için ilk hangi toplamı hesaplarsın?</p>
+</header>
+<article class="lesson">
+<section class="lsec" id="gramer-1" data-min="3">
+  <h2>Bir sözcük türet</h2>
+  <p>S → aSb veya ε olsun. Bir kez sarıp içte boş sözcüğü seçersen ab elde edersin. İkinci sarma aabb verir.</p>
+  <div class="box box--intuition">Her sarma sola bir a ve sağa bir b ekler.</div>
+</section>
+<section class="lsec" id="gramer-2" data-min="3">
+  <h2>İki ağaç bul</h2>
+  <p>E → E+E veya a kuralında kökün solunu genişletirsen (a+a)+a, sağını genişletirsen a+(a+a) çıkar.</p>
+  <div class="box box--rule">Aynı cümleye iki ayrı ayrıştırma ağacı (parse tree) düşerse gramer belirsizdir (ambiguous).</div>
+  <div class="quiz" id="cse434-gramer-q1">
+    <p class="quiz__q">S → aSb veya ε ile abab çıkar mı?</p>
+    <button class="quiz__opt" data-correct>Hayır<span class="why">İlk b görüldükten sonra a üretilemez.</span></button>
+    <button class="quiz__opt">Evet<span class="why">İlk b görüldükten sonra a üretilemez.</span></button>
+  </div>
+</section>
+<section class="lsec" id="gramer-3" data-min="3">
+  <h2>Birleşme yönünü sabitle</h2>
+  <p>E → E+a veya a yaz. Kökün sağında yalnızca a kalabilir. Böylece üç terimli toplamada soldaki toplam daha derinde yer alır.</p>
+  <div class="box box--trap">Aynı ağacın dallarını farklı sırayla açmak tek başına belirsizlik kanıtı değildir.</div>
+  <div class="box box--example">İlk gramerin dili $a^n b^n$ biçimindedir, $n ≥ 0$.</div>
+  <div class="quiz" id="cse434-gramer-q2">
+    <p class="quiz__q">E → E+a veya a hangi birleşmeyi zorlar?</p>
+    <button class="quiz__opt">Sağ<span class="why">Sağdaki a tekrar genişletilemez.</span></button>
+    <button class="quiz__opt" data-correct>Sol<span class="why">Sağdaki a tekrar genişletilemez.</span></button>
+  </div>
+</section>
+</article>

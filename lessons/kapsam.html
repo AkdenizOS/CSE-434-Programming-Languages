@@ -1,0 +1,33 @@
+<header class="lesson-head">
+  <span class="chip chip--vize">Vize</span> <a href="../resources/slides/pl12ch5.pdf">Bölüm 5 (PDF)</a>
+  <h1>Bağlama ve kapsam</h1>
+  <p class="lead">Bir fonksiyonu başka yerden çağırmak okuduğu x değerini değiştirir mi?</p>
+</header>
+<article class="lesson">
+<section class="lsec" id="kapsam-1" data-min="3">
+  <h2>İki ayrı bağ</h2>
+  <p>Ana program x değerini 2 yapıyor. İçerideki f kendi yerel x değerini 9 yapıyor. f içinden ana programda tanımlı g çağrılıyor. g yalnızca x yazdırıyor.</p>
+  <div class="box box--intuition">Gölgeleme (shadowing) aynı adlı dış bağa erişimi örter. Dış hücrenin değeri korunur.</div>
+</section>
+<section class="lsec" id="kapsam-2" data-min="3">
+  <h2>Tanım yerini izle</h2>
+  <p>Statik kapsamda (lexical scope) g gövdesinden başlayıp onu metinde çevreleyen bloklara çık. İlk x ana programdadır. Çıktı 2 olur.</p>
+  <div class="box box--rule">Çağrı yerini değiştirsen bile g aynı tanım ortamına bakar.</div>
+  <div class="quiz" id="cse434-kapsam-q1">
+    <p class="quiz__q">Global x=2, f içinde yerel x=9. Globalde tanımlı g, f içinden çağrılırsa statik kapsamda x kaçtır?</p>
+    <button class="quiz__opt" data-correct>2<span class="why">g tanımını çevreleyen blok global bloktur.</span></button>
+    <button class="quiz__opt">9<span class="why">g tanımını çevreleyen blok global bloktur.</span></button>
+  </div>
+</section>
+<section class="lsec" id="kapsam-3" data-min="3">
+  <h2>Çağrı zincirini izle</h2>
+  <p>Dinamik kapsamda (dynamic scope) g içinde x yoksa çağıran f içinde ara. İlk eşleşme 9 olur. Ana program doğrudan g çağırsaydı sonuç 2 olurdu.</p>
+  <div class="box box--trap">Aynı adı iki kez listeleme. En yakın etkin bağ daha dıştakini örter.</div>
+  <div class="box box--example">Bu örnekte çağrı sırası $main → f → g$ olur.</div>
+  <div class="quiz" id="cse434-kapsam-q2">
+    <p class="quiz__q">main → f → g zincirinde yalnız main ve f içinde y var. Dinamik kapsamda g hangisini görür?</p>
+    <button class="quiz__opt">main<span class="why">Çağıranlar arasında ilk y f içindedir.</span></button>
+    <button class="quiz__opt" data-correct>f<span class="why">Çağıranlar arasında ilk y f içindedir.</span></button>
+  </div>
+</section>
+</article>

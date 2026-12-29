@@ -1,0 +1,33 @@
+<header class="lesson-head">
+  <span class="chip chip--vize">Vize</span> <a href="../resources/slides/pl12ch1.pdf">Bölüm 1 (PDF)</a> · <a href="../resources/slides/pl12ch2.pdf">Bölüm 2 (PDF)</a>
+  <h1>Dil tasarımı ve okunabilirlik</h1>
+  <p class="lead">Bir operatörün anlamını öğrenmek için kaç türü bilmen gerekiyor?</p>
+</header>
+<article class="lesson">
+<section class="lsec" id="tasarim-1" data-min="3">
+  <h2>Okuma maliyeti</h2>
+  <p>3 + 4 toplam verirken bir dilde iki metin + ile birleşebilir. a + b ifadesini yorumlamak için a ve b türlerini bul.</p>
+  <div class="box box--intuition">Okunabilirlik (readability), okuyucunun kodun davranışını ne kadar kolay çıkarabildiğini ölçer.</div>
+</section>
+<section class="lsec" id="tasarim-2" data-min="3">
+  <h2>Tasarımdaki ödün</h2>
+  <p>Bir matris toplamını tek operatörle yazmak döngü ayrıntılarını gizler. Aynı operatörü dosya silmek için kullanırsan okur yan etkiyi kestiremez.</p>
+  <div class="box box--rule">Operatör yükleme (overloading) yazmayı kolaylaştırabilir. Anlamların tutarlılığı okunabilirliği korur.</div>
+  <div class="quiz" id="cse434-tasarim-q1">
+    <p class="quiz__q">Bir programı anlama kolaylığı hangi ölçüttür?</p>
+    <button class="quiz__opt">Writability<span class="why">Writability programı yazma kolaylığını ölçer.</span></button>
+    <button class="quiz__opt" data-correct>Readability<span class="why">Writability programı yazma kolaylığını ölçer.</span></button>
+  </div>
+</section>
+<section class="lsec" id="tasarim-3" data-min="3">
+  <h2>Hatanın bedeli</h2>
+  <p>Dizi sınırı kontrolü her erişimde ek iş yapabilir. Hatalı indisi erişim anında yakalamak ise hata ayıklama süresini kısaltır.</p>
+  <div class="box box--trap">Maliyeti yalnızca çalışma süresiyle ölçersen bakım ve test giderlerini kaçırırsın.</div>
+  <div class="box box--example">$n$ erişimde her seferinde bir kontrol yapılırsa toplam $n$ kontrol gerekir.</div>
+  <div class="quiz" id="cse434-tasarim-q2">
+    <p class="quiz__q">İndis hatasını yakalamak hangi ölçütü doğrudan destekler?</p>
+    <button class="quiz__opt" data-correct>Reliability<span class="why">Güvenilirlik, belirtilen davranışı korumakla ilgilidir.</span></button>
+    <button class="quiz__opt">Kod kısalığı<span class="why">Güvenilirlik, belirtilen davranışı korumakla ilgilidir.</span></button>
+  </div>
+</section>
+</article>

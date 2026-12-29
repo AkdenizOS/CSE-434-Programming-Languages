@@ -1,0 +1,291 @@
+{
+  "version": 2,
+  "code": "CSE 434",
+  "slug": "cse-434",
+  "repo": "CSE-434-Programming-Languages",
+  "title": "Programming Languages",
+  "program": "cse",
+  "year": 4,
+  "lead": "Lex ve Yacc ile kaynak kodu çözümle. Kapsam kurallarını karşılaştır, Scheme listelerini ve lambda ifadelerini adım adım izle.",
+  "start": {
+    "title": "İlk dersten başla",
+    "page": "?konu=lex"
+  },
+  "questions": "exams/questions.json",
+  "parts": [
+    {
+      "title": "Vize · Dil tasarımı ve çözümleme",
+      "exam": "vize",
+      "items": [
+        {
+          "kind": "lesson",
+          "title": "Lex ve Yacc ile ilk analiz",
+          "slug": "lex",
+          "file": "lessons/lex.html",
+          "min": 9
+        },
+        {
+          "kind": "lesson",
+          "title": "Dil tasarımı ve okunabilirlik",
+          "slug": "tasarim",
+          "file": "lessons/tasarim.html",
+          "min": 9
+        },
+        {
+          "kind": "lesson",
+          "title": "BNF ve belirsizlik",
+          "slug": "gramer",
+          "file": "lessons/gramer.html",
+          "min": 9
+        },
+        {
+          "kind": "lesson",
+          "title": "LR ayrıştırma ve önkoşullar",
+          "slug": "analiz",
+          "file": "lessons/analiz.html",
+          "min": 9
+        },
+        {
+          "kind": "lesson",
+          "title": "Bağlama ve kapsam",
+          "slug": "kapsam",
+          "file": "lessons/kapsam.html",
+          "min": 9
+        },
+        {
+          "kind": "lesson",
+          "title": "Diziler ve bellek düzeni",
+          "slug": "turler",
+          "file": "lessons/turler.html",
+          "min": 9
+        }
+      ]
+    },
+    {
+      "title": "Final · Fonksiyonel programlama ve sınav tekrarı",
+      "exam": "final",
+      "items": [
+        {
+          "kind": "lesson",
+          "title": "Scheme ile liste okuma",
+          "slug": "scheme",
+          "file": "lessons/scheme.html",
+          "min": 9
+        },
+        {
+          "kind": "lesson",
+          "title": "Lambda, map ve özyineleme",
+          "slug": "lambda",
+          "file": "lessons/lambda.html",
+          "min": 9
+        },
+        {
+          "kind": "lesson",
+          "title": "Kısa devre ve parametre aktarımı",
+          "slug": "ifadeler",
+          "file": "lessons/ifadeler.html",
+          "min": 9
+        }
+      ]
+    },
+    {
+      "title": "Çalışma",
+      "items": [
+        {
+          "kind": "questions",
+          "title": "Çıkmış sorular ve alıştırmalar"
+        },
+        {
+          "kind": "note",
+          "title": "Ders bilgileri",
+          "file": "course-info.md"
+        }
+      ]
+    },
+    {
+      "title": "Ders ve video notları",
+      "items": [
+        {
+          "kind": "note",
+          "title": "Fonksiyonel programlama · 1",
+          "file": "resources/notes/functional-programming/transcripts/fp1.md"
+        },
+        {
+          "kind": "note",
+          "title": "Fonksiyonel programlama · 2",
+          "file": "resources/notes/functional-programming/transcripts/fp2.md"
+        },
+        {
+          "kind": "note",
+          "title": "Fonksiyonel programlama · 3",
+          "file": "resources/notes/functional-programming/transcripts/fp3.md"
+        },
+        {
+          "kind": "note",
+          "title": "Fonksiyonel programlama · 4",
+          "file": "resources/notes/functional-programming/transcripts/fp4.md"
+        },
+        {
+          "kind": "note",
+          "title": "Fonksiyonel programlama · 5.1",
+          "file": "resources/notes/functional-programming/transcripts/fp5.1.md"
+        },
+        {
+          "kind": "note",
+          "title": "Fonksiyonel programlama · 5.2",
+          "file": "resources/notes/functional-programming/transcripts/fp5.2.md"
+        },
+        {
+          "kind": "note",
+          "title": "Syntax and Semantics",
+          "file": "resources/notes/syntax-and-semantics/Readme.md"
+        },
+        {
+          "kind": "note",
+          "title": "Video · Part01",
+          "file": "resources/videos/Part01.md"
+        },
+        {
+          "kind": "note",
+          "title": "Video · Part02",
+          "file": "resources/videos/Part02.md"
+        },
+        {
+          "kind": "note",
+          "title": "Video · videos",
+          "file": "resources/videos/videos.md"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "group": "Slaytlar",
+      "title": "1. Preliminaries",
+      "file": "resources/slides/pl12ch1.pdf"
+    },
+    {
+      "group": "Slaytlar",
+      "title": "2. Evolution of PL",
+      "file": "resources/slides/pl12ch2.pdf"
+    },
+    {
+      "group": "Slaytlar",
+      "title": "3. Describing Syntax and Semantics",
+      "file": "resources/slides/pl12ch3.pdf"
+    },
+    {
+      "group": "Slaytlar",
+      "title": "4. Lexical and Syntax Analysis",
+      "file": "resources/slides/pl12ch4.pdf"
+    },
+    {
+      "group": "Slaytlar",
+      "title": "5. Names, Bindings, and Scopes",
+      "file": "resources/slides/pl12ch5.pdf"
+    },
+    {
+      "group": "Slaytlar",
+      "title": "6. Data Types",
+      "file": "resources/slides/pl12ch6.pdf"
+    },
+    {
+      "group": "Slaytlar",
+      "title": "7. Expressions and Assignment Statements",
+      "file": "resources/slides/pl12ch7.pdf"
+    },
+    {
+      "group": "Slaytlar",
+      "title": "8. Statement-Level Control Structures",
+      "file": "resources/slides/pl12ch8.pdf"
+    },
+    {
+      "group": "Slaytlar",
+      "title": "9. Subprograms",
+      "file": "resources/slides/pl12ch9.pdf"
+    },
+    {
+      "group": "Slaytlar",
+      "title": "10. Implementing Subprograms",
+      "file": "resources/slides/pl12ch10.pdf"
+    },
+    {
+      "group": "Slaytlar",
+      "title": "11. Abstract Data Types and Encapsulation Concepts",
+      "file": "resources/slides/pl12ch11.pdf"
+    },
+    {
+      "group": "Slaytlar",
+      "title": "12. Support for OOP",
+      "file": "resources/slides/pl12ch12.pdf"
+    },
+    {
+      "group": "Slaytlar",
+      "title": "13. Concurrency",
+      "file": "resources/slides/pl12ch13.pdf"
+    },
+    {
+      "group": "Slaytlar",
+      "title": "14. Exceptions Events",
+      "file": "resources/slides/pl12ch14.pdf"
+    },
+    {
+      "group": "Slaytlar",
+      "title": "15. FP",
+      "file": "resources/slides/pl12ch15.pdf"
+    },
+    {
+      "group": "Slaytlar",
+      "title": "16. LP",
+      "file": "resources/slides/pl12ch16.pdf"
+    },
+    {
+      "group": "Kaynaklar",
+      "title": "Ders izlencesi",
+      "file": "resources/syl26.pdf"
+    },
+    {
+      "group": "Kaynaklar",
+      "title": "Fonksiyonel programlama",
+      "file": "resources/notes/functional-programming/fp_lecture.pdf"
+    },
+    {
+      "group": "Kaynaklar",
+      "title": "Sebesta · 10. baskı",
+      "file": "resources/books/concepts-of-programming-languages-10th-sebesta.pdf"
+    },
+    {
+      "group": "Kaynaklar",
+      "title": "Sebesta · Veri türleri",
+      "file": "resources/books/sebesta_ch6.pdf"
+    },
+    {
+      "group": "Kaynaklar",
+      "title": "Lex başlangıç kuralları",
+      "file": "resources/code/pl-lex-starter-kit/myprog.l"
+    },
+    {
+      "group": "Kaynaklar",
+      "title": "SML · Liste fonksiyonları",
+      "file": "resources/code/pl-mooc/ml/chapter1/11_list_functions.sml"
+    }
+  ],
+  "assignments": [
+    {
+      "title": "1 · Lex",
+      "file": "assignments/project-lex.pdf"
+    },
+    {
+      "title": "2 · Yacc",
+      "file": "assignments/project-yacc.pdf"
+    },
+    {
+      "title": "Dil inceleme yönergesi",
+      "file": "assignments/pl-investigation/instructions.md"
+    },
+    {
+      "title": "Lisp sunumu",
+      "file": "assignments/pl-investigation/Lisp-The-Language-That-Shaped-Modern-Computing.pdf"
+    }
+  ]
+}

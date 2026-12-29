@@ -1,0 +1,54 @@
+<header class="lesson-head">
+  <span class="chip chip--vize">Vize</span> <a href="../resources/slides/pl12ch6.pdf">Bölüm 6 (PDF)</a>
+  <h1>Diziler ve bellek düzeni</h1>
+  <p class="lead">İki satır ve üç sütun tek bir bellek çizgisine nasıl yerleşir?</p>
+</header>
+<article class="lesson">
+<section class="lsec" id="turler-1" data-min="3">
+  <h2>Hücreleri sırala</h2>
+  <p>Satırlar ABC ve DEF olsun. Satır öncelikli (row-major) yerleşim ABCDEF, sütun öncelikli (column-major) yerleşim ADBECF üretir.</p>
+  <div class="box box--intuition">İlk düzende sağa, ikinci düzende aşağı bir adım bellekte komşuya gider.</div>
+</section>
+<section class="lsec" id="turler-2" data-min="3">
+  <h2>Adresi hesapla</h2>
+  <p>Sıfır tabanlı dizide E için satır 1, sütun 1. Satır düzeninde bir tam satır ve bir hücre geç. Başlangıç 100, hücre 4 baytsa adres 116 olur.</p>
+  <div class="box box--rule">Ofseti önce hücre cinsinden bul, sonra hücre boyuyla çarpıp taban adresine ekle.</div>
+  <div id="turler-iz"></div>
+  <div class="quiz" id="cse434-turler-q1">
+    <p class="quiz__q">ABC ve DEF satırları sütun düzeninde saklanırsa A ardından ne gelir?</p>
+    <button class="quiz__opt">B<span class="why">Önce ilk sütun tamamlanır.</span></button>
+    <button class="quiz__opt" data-correct>D<span class="why">Önce ilk sütun tamamlanır.</span></button>
+  </div>
+</section>
+<section class="lsec" id="turler-3" data-min="3">
+  <h2>Yerleşimi sınamak</h2>
+  <p>Aynı satırdaki iki komşu elemanın adres farkını ölç. Örnekte 4 bayt satır düzenine, 8 bayt sütun düzenine işaret eder.</p>
+  <div class="box box--trap">Bu çıkarım bitişik, dolgusuz bir dikdörtgen dizi gerektirir. Ayrı satır nesneleri aynı garantiyi vermez.</div>
+  <div class="box box--example">$R$ satır ve $C$ sütunda hücre ofseti satır düzeninde $iC+j$, sütun düzeninde $jR+i$ olur.</div>
+  <div class="quiz" id="cse434-turler-q2">
+    <p class="quiz__q">Sıfır tabanlı, 5 sütunlu satır düzeninde [2,1] ofseti kaç hücredir?</p>
+    <button class="quiz__opt" data-correct>11<span class="why">İki tam satır 10 hücre tutar.</span></button>
+    <button class="quiz__opt">7<span class="why">İki tam satır 10 hücre tutar.</span></button>
+  </div>
+</section>
+</article>
+<script>
+(() => {
+  const frames = [];
+  const grid = ['ABC', 'DEF'];
+  let rows = '', cols = '';
+  for (let k = 0; k < 6; k++) {
+    rows += grid[Math.floor(k / 3)][k % 3];
+    cols += grid[k % 2][Math.floor(k / 2)];
+    frames.push({ text: 'Satır: ' + rows + ' · Sütun: ' + cols, caption: 'Adres: ' + (100 + 4 * k) });
+  }
+  Lab.stepper(document.getElementById("turler-iz"), {
+    title: "İki bellek düzenini karşılaştır",
+    frames,
+    render(frame, index, stage) {
+      stage.style.color = "var(--accent)";
+      stage.textContent = frame.text;
+    }
+  });
+})();
+</script>
